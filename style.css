@@ -336,6 +336,15 @@ nav ul.nav li.dropdown.active>a.dropdown-toggle::before {
     text-decoration: underline;
 }
 
+.white-link {
+    color: white;
+    text-decoration: none;
+}
+
+.white-link:hover {
+    text-decoration: underline;
+}
+
 .license-link {
     font-size: 0.4em;
     color: orange;
